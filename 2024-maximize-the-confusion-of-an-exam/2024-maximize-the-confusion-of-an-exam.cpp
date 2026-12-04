@@ -9,7 +9,7 @@ public:
         for(r=0;r<answerKey.size();r++){
             mp[answerKey[r]]++;
             maxi=max(maxi,mp[answerKey[r]]);
-            while((r-l+1)-maxi>k){
+            if((r-l+1)-maxi>k){
                 mp[answerKey[l]]--;
                 l++;
             }
