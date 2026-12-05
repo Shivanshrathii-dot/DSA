@@ -124,6 +124,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/Shivanshrathii-dot/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0454-4sum-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0454-4sum-ii) |
+| [0567-permutation-in-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0567-permutation-in-string) |
 | [1512-number-of-good-pairs](https://github.com/Shivanshrathii-dot/DSA/tree/master/1512-number-of-good-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shivanshrathii-dot/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/Shivanshrathii-dot/DSA/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
@@ -176,6 +177,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/Shivanshrathii-dot/DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Shivanshrathii-dot/DSA/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/Shivanshrathii-dot/DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shivanshrathii-dot/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -241,6 +243,7 @@
 | [0219-contains-duplicate-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shivanshrathii-dot/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0567-permutation-in-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0567-permutation-in-string) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Shivanshrathii-dot/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Shivanshrathii-dot/DSA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Bucket Sort
@@ -288,6 +291,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/Shivanshrathii-dot/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/Shivanshrathii-dot/DSA/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0567-permutation-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/Shivanshrathii-dot/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1544-make-the-string-great](https://github.com/Shivanshrathii-dot/DSA/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/Shivanshrathii-dot/DSA/tree/master/1598-crawler-log-folder) |
