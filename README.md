@@ -89,6 +89,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shivanshrathii-dot/DSA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Shivanshrathii-dot/DSA/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/Shivanshrathii-dot/DSA/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/Shivanshrathii-dot/DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Shivanshrathii-dot/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Shivanshrathii-dot/DSA/tree/master/0066-plus-one) |
@@ -114,6 +115,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shivanshrathii-dot/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/Shivanshrathii-dot/DSA/tree/master/0012-integer-to-roman) |
 | [0036-valid-sudoku](https://github.com/Shivanshrathii-dot/DSA/tree/master/0036-valid-sudoku) |
 | [0076-minimum-window-substring](https://github.com/Shivanshrathii-dot/DSA/tree/master/0076-minimum-window-substring) |
 | [0138-copy-list-with-random-pointer](https://github.com/Shivanshrathii-dot/DSA/tree/master/0138-copy-list-with-random-pointer) |
@@ -292,6 +294,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shivanshrathii-dot/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Shivanshrathii-dot/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Shivanshrathii-dot/DSA/tree/master/0008-string-to-integer-atoi) |
+| [0012-integer-to-roman](https://github.com/Shivanshrathii-dot/DSA/tree/master/0012-integer-to-roman) |
 | [0076-minimum-window-substring](https://github.com/Shivanshrathii-dot/DSA/tree/master/0076-minimum-window-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0344-reverse-string) |
