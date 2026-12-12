@@ -16,6 +16,7 @@
 | [0036-valid-sudoku](https://github.com/Shivanshrathii-dot/DSA/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Shivanshrathii-dot/DSA/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Shivanshrathii-dot/DSA/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Shivanshrathii-dot/DSA/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Shivanshrathii-dot/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Shivanshrathii-dot/DSA/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -118,6 +119,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shivanshrathii-dot/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Shivanshrathii-dot/DSA/tree/master/0012-integer-to-roman) |
 | [0036-valid-sudoku](https://github.com/Shivanshrathii-dot/DSA/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/Shivanshrathii-dot/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Shivanshrathii-dot/DSA/tree/master/0076-minimum-window-substring) |
 | [0138-copy-list-with-random-pointer](https://github.com/Shivanshrathii-dot/DSA/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Shivanshrathii-dot/DSA/tree/master/0141-linked-list-cycle) |
@@ -223,6 +225,7 @@
 | [0015-3sum](https://github.com/Shivanshrathii-dot/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Shivanshrathii-dot/DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Shivanshrathii-dot/DSA/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Shivanshrathii-dot/DSA/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Shivanshrathii-dot/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Shivanshrathii-dot/DSA/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0147-insertion-sort-list) |
@@ -298,6 +301,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Shivanshrathii-dot/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Shivanshrathii-dot/DSA/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/Shivanshrathii-dot/DSA/tree/master/0012-integer-to-roman) |
+| [0049-group-anagrams](https://github.com/Shivanshrathii-dot/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Shivanshrathii-dot/DSA/tree/master/0076-minimum-window-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0344-reverse-string) |
