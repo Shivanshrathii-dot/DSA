@@ -40,6 +40,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0454-4sum-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0454-4sum-ii) |
 | [0704-binary-search](https://github.com/Shivanshrathii-dot/DSA/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/Shivanshrathii-dot/DSA/tree/master/0705-design-hashset) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shivanshrathii-dot/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0904-fruit-into-baskets](https://github.com/Shivanshrathii-dot/DSA/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/Shivanshrathii-dot/DSA/tree/master/0905-sort-array-by-parity) |
@@ -134,6 +135,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0454-4sum-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0454-4sum-ii) |
 | [0567-permutation-in-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0567-permutation-in-string) |
+| [0705-design-hashset](https://github.com/Shivanshrathii-dot/DSA/tree/master/0705-design-hashset) |
 | [0904-fruit-into-baskets](https://github.com/Shivanshrathii-dot/DSA/tree/master/0904-fruit-into-baskets) |
 | [1512-number-of-good-pairs](https://github.com/Shivanshrathii-dot/DSA/tree/master/1512-number-of-good-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shivanshrathii-dot/DSA/tree/master/2351-first-letter-to-appear-twice) |
@@ -369,6 +371,7 @@
 | [0206-reverse-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0237-delete-node-in-a-linked-list) |
+| [0705-design-hashset](https://github.com/Shivanshrathii-dot/DSA/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Geometry
@@ -378,6 +381,7 @@
 ## Design
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/Shivanshrathii-dot/DSA/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0707-design-linked-list) |
 ## Divide and Conquer
 |  |
@@ -438,4 +442,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Shivanshrathii-dot/DSA/tree/master/0023-merge-k-sorted-lists) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Shivanshrathii-dot/DSA/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
