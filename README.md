@@ -386,6 +386,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Shivanshrathii-dot/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/Shivanshrathii-dot/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0705-design-hashset](https://github.com/Shivanshrathii-dot/DSA/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0707-design-linked-list) |
 ## Divide and Conquer
@@ -402,6 +403,7 @@
 | [0042-trapping-rain-water](https://github.com/Shivanshrathii-dot/DSA/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shivanshrathii-dot/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/Shivanshrathii-dot/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/Shivanshrathii-dot/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0234-palindrome-linked-list) |
 | [1544-make-the-string-great](https://github.com/Shivanshrathii-dot/DSA/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/Shivanshrathii-dot/DSA/tree/master/1598-crawler-log-folder) |
@@ -456,4 +458,5 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Shivanshrathii-dot/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/Shivanshrathii-dot/DSA/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
