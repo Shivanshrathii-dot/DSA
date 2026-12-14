@@ -307,6 +307,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Shivanshrathii-dot/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Shivanshrathii-dot/DSA/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/Shivanshrathii-dot/DSA/tree/master/0012-integer-to-roman) |
+| [0020-valid-parentheses](https://github.com/Shivanshrathii-dot/DSA/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Shivanshrathii-dot/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Shivanshrathii-dot/DSA/tree/master/0076-minimum-window-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0151-reverse-words-in-a-string) |
@@ -400,6 +401,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Shivanshrathii-dot/DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Shivanshrathii-dot/DSA/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shivanshrathii-dot/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/Shivanshrathii-dot/DSA/tree/master/0225-implement-stack-using-queues) |
@@ -459,4 +461,8 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Shivanshrathii-dot/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Shivanshrathii-dot/DSA/tree/master/0232-implement-queue-using-stacks) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Shivanshrathii-dot/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
