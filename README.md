@@ -310,6 +310,7 @@
 | [0020-valid-parentheses](https://github.com/Shivanshrathii-dot/DSA/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Shivanshrathii-dot/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Shivanshrathii-dot/DSA/tree/master/0049-group-anagrams) |
+| [0071-simplify-path](https://github.com/Shivanshrathii-dot/DSA/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/Shivanshrathii-dot/DSA/tree/master/0076-minimum-window-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0344-reverse-string) |
@@ -405,6 +406,7 @@
 | [0020-valid-parentheses](https://github.com/Shivanshrathii-dot/DSA/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Shivanshrathii-dot/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Shivanshrathii-dot/DSA/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/Shivanshrathii-dot/DSA/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shivanshrathii-dot/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/Shivanshrathii-dot/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Shivanshrathii-dot/DSA/tree/master/0232-implement-queue-using-stacks) |
