@@ -62,6 +62,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Shivanshrathii-dot/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shivanshrathii-dot/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Shivanshrathii-dot/DSA/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2454-next-greater-element-iv](https://github.com/Shivanshrathii-dot/DSA/tree/master/2454-next-greater-element-iv) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Shivanshrathii-dot/DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/Shivanshrathii-dot/DSA/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2963-count-the-number-of-good-partitions](https://github.com/Shivanshrathii-dot/DSA/tree/master/2963-count-the-number-of-good-partitions) |
@@ -227,6 +228,7 @@
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Shivanshrathii-dot/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Shivanshrathii-dot/DSA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Shivanshrathii-dot/DSA/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2454-next-greater-element-iv](https://github.com/Shivanshrathii-dot/DSA/tree/master/2454-next-greater-element-iv) |
 ## Sorting
 |  |
 | ------- |
@@ -248,6 +250,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Shivanshrathii-dot/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Shivanshrathii-dot/DSA/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shivanshrathii-dot/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2454-next-greater-element-iv](https://github.com/Shivanshrathii-dot/DSA/tree/master/2454-next-greater-element-iv) |
 | [3731-find-missing-elements](https://github.com/Shivanshrathii-dot/DSA/tree/master/3731-find-missing-elements) |
 ## Quicksort
 |  |
@@ -420,12 +423,14 @@
 | [0503-next-greater-element-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0503-next-greater-element-ii) |
 | [1544-make-the-string-great](https://github.com/Shivanshrathii-dot/DSA/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/Shivanshrathii-dot/DSA/tree/master/1598-crawler-log-folder) |
+| [2454-next-greater-element-iv](https://github.com/Shivanshrathii-dot/DSA/tree/master/2454-next-greater-element-iv) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Shivanshrathii-dot/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shivanshrathii-dot/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/Shivanshrathii-dot/DSA/tree/master/0912-sort-an-array) |
+| [2454-next-greater-element-iv](https://github.com/Shivanshrathii-dot/DSA/tree/master/2454-next-greater-element-iv) |
 ## Quickselect
 |  |
 | ------- |
@@ -462,6 +467,7 @@
 | [0042-trapping-rain-water](https://github.com/Shivanshrathii-dot/DSA/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Shivanshrathii-dot/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0503-next-greater-element-ii) |
+| [2454-next-greater-element-iv](https://github.com/Shivanshrathii-dot/DSA/tree/master/2454-next-greater-element-iv) |
 ## Tournament Sort
 |  |
 | ------- |
