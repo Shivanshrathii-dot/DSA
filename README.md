@@ -43,6 +43,7 @@
 | [0503-next-greater-element-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/Shivanshrathii-dot/DSA/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/Shivanshrathii-dot/DSA/tree/master/0705-design-hashset) |
+| [0739-daily-temperatures](https://github.com/Shivanshrathii-dot/DSA/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shivanshrathii-dot/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0904-fruit-into-baskets](https://github.com/Shivanshrathii-dot/DSA/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/Shivanshrathii-dot/DSA/tree/master/0905-sort-array-by-parity) |
@@ -426,6 +427,7 @@
 | [0234-palindrome-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Shivanshrathii-dot/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/Shivanshrathii-dot/DSA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Shivanshrathii-dot/DSA/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Shivanshrathii-dot/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [1544-make-the-string-great](https://github.com/Shivanshrathii-dot/DSA/tree/master/1544-make-the-string-great) |
@@ -475,6 +477,7 @@
 | [0042-trapping-rain-water](https://github.com/Shivanshrathii-dot/DSA/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Shivanshrathii-dot/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/Shivanshrathii-dot/DSA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Shivanshrathii-dot/DSA/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Shivanshrathii-dot/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [2454-next-greater-element-iv](https://github.com/Shivanshrathii-dot/DSA/tree/master/2454-next-greater-element-iv) |
