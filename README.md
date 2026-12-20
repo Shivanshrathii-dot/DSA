@@ -40,6 +40,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Shivanshrathii-dot/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0454-4sum-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0454-4sum-ii) |
+| [0456-132-pattern](https://github.com/Shivanshrathii-dot/DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Shivanshrathii-dot/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/Shivanshrathii-dot/DSA/tree/master/0704-binary-search) |
@@ -228,6 +229,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Shivanshrathii-dot/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivanshrathii-dot/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0456-132-pattern](https://github.com/Shivanshrathii-dot/DSA/tree/master/0456-132-pattern) |
 | [0704-binary-search](https://github.com/Shivanshrathii-dot/DSA/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shivanshrathii-dot/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shivanshrathii-dot/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -428,6 +430,7 @@
 | [0225-implement-stack-using-queues](https://github.com/Shivanshrathii-dot/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Shivanshrathii-dot/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0234-palindrome-linked-list) |
+| [0456-132-pattern](https://github.com/Shivanshrathii-dot/DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Shivanshrathii-dot/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Shivanshrathii-dot/DSA/tree/master/0739-daily-temperatures) |
@@ -480,6 +483,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Shivanshrathii-dot/DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shivanshrathii-dot/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0456-132-pattern](https://github.com/Shivanshrathii-dot/DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Shivanshrathii-dot/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Shivanshrathii-dot/DSA/tree/master/0739-daily-temperatures) |
@@ -513,4 +517,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shivanshrathii-dot/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/Shivanshrathii-dot/DSA/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
