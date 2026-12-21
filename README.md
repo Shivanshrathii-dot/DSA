@@ -335,6 +335,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Shivanshrathii-dot/DSA/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/Shivanshrathii-dot/DSA/tree/master/0392-is-subsequence) |
+| [0402-remove-k-digits](https://github.com/Shivanshrathii-dot/DSA/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/Shivanshrathii-dot/DSA/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shivanshrathii-dot/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -435,6 +436,7 @@
 | [0225-implement-stack-using-queues](https://github.com/Shivanshrathii-dot/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Shivanshrathii-dot/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/Shivanshrathii-dot/DSA/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/Shivanshrathii-dot/DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Shivanshrathii-dot/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0503-next-greater-element-ii) |
@@ -480,6 +482,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shivanshrathii-dot/DSA/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/Shivanshrathii-dot/DSA/tree/master/0402-remove-k-digits) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Shivanshrathii-dot/DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Combinatorics
 |  |
@@ -491,6 +494,7 @@
 | [0042-trapping-rain-water](https://github.com/Shivanshrathii-dot/DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shivanshrathii-dot/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Shivanshrathii-dot/DSA/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/Shivanshrathii-dot/DSA/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/Shivanshrathii-dot/DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Shivanshrathii-dot/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Shivanshrathii-dot/DSA/tree/master/0503-next-greater-element-ii) |
