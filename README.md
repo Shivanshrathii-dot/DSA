@@ -158,6 +158,7 @@
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/Shivanshrathii-dot/DSA/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2963-count-the-number-of-good-partitions](https://github.com/Shivanshrathii-dot/DSA/tree/master/2963-count-the-number-of-good-partitions) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shivanshrathii-dot/DSA/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivanshrathii-dot/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Shivanshrathii-dot/DSA/tree/master/3731-find-missing-elements) |
 ## Counting
 |  |
@@ -167,6 +168,7 @@
 | [0992-subarrays-with-k-different-integers](https://github.com/Shivanshrathii-dot/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1512-number-of-good-pairs](https://github.com/Shivanshrathii-dot/DSA/tree/master/1512-number-of-good-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shivanshrathii-dot/DSA/tree/master/2351-first-letter-to-appear-twice) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivanshrathii-dot/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -263,6 +265,7 @@
 | [1051-height-checker](https://github.com/Shivanshrathii-dot/DSA/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shivanshrathii-dot/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2454-next-greater-element-iv](https://github.com/Shivanshrathii-dot/DSA/tree/master/2454-next-greater-element-iv) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivanshrathii-dot/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Shivanshrathii-dot/DSA/tree/master/3731-find-missing-elements) |
 ## Quicksort
 |  |
@@ -352,6 +355,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shivanshrathii-dot/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shivanshrathii-dot/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [3498-reverse-degree-of-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivanshrathii-dot/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3794-reverse-string-prefix](https://github.com/Shivanshrathii-dot/DSA/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shivanshrathii-dot/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
@@ -486,6 +490,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shivanshrathii-dot/DSA/tree/master/0011-container-with-most-water) |
 | [0402-remove-k-digits](https://github.com/Shivanshrathii-dot/DSA/tree/master/0402-remove-k-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivanshrathii-dot/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Shivanshrathii-dot/DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Combinatorics
 |  |
