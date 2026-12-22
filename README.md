@@ -66,6 +66,7 @@
 | [1512-number-of-good-pairs](https://github.com/Shivanshrathii-dot/DSA/tree/master/1512-number-of-good-pairs) |
 | [1550-three-consecutive-odds](https://github.com/Shivanshrathii-dot/DSA/tree/master/1550-three-consecutive-odds) |
 | [1598-crawler-log-folder](https://github.com/Shivanshrathii-dot/DSA/tree/master/1598-crawler-log-folder) |
+| [1670-design-front-middle-back-queue](https://github.com/Shivanshrathii-dot/DSA/tree/master/1670-design-front-middle-back-queue) |
 | [1672-richest-customer-wealth](https://github.com/Shivanshrathii-dot/DSA/tree/master/1672-richest-customer-wealth) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Shivanshrathii-dot/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shivanshrathii-dot/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -411,6 +412,7 @@
 | [0705-design-hashset](https://github.com/Shivanshrathii-dot/DSA/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0876-middle-of-the-linked-list) |
+| [1670-design-front-middle-back-queue](https://github.com/Shivanshrathii-dot/DSA/tree/master/1670-design-front-middle-back-queue) |
 ## Geometry
 |  |
 | ------- |
@@ -426,6 +428,7 @@
 | [0705-design-hashset](https://github.com/Shivanshrathii-dot/DSA/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/Shivanshrathii-dot/DSA/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/Shivanshrathii-dot/DSA/tree/master/0901-online-stock-span) |
+| [1670-design-front-middle-back-queue](https://github.com/Shivanshrathii-dot/DSA/tree/master/1670-design-front-middle-back-queue) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -533,6 +536,7 @@
 | [0239-sliding-window-maximum](https://github.com/Shivanshrathii-dot/DSA/tree/master/0239-sliding-window-maximum) |
 | [0622-design-circular-queue](https://github.com/Shivanshrathii-dot/DSA/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Shivanshrathii-dot/DSA/tree/master/0641-design-circular-deque) |
+| [1670-design-front-middle-back-queue](https://github.com/Shivanshrathii-dot/DSA/tree/master/1670-design-front-middle-back-queue) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -542,6 +546,7 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Shivanshrathii-dot/DSA/tree/master/0901-online-stock-span) |
+| [1670-design-front-middle-back-queue](https://github.com/Shivanshrathii-dot/DSA/tree/master/1670-design-front-middle-back-queue) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -555,4 +560,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Shivanshrathii-dot/DSA/tree/master/0239-sliding-window-maximum) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/Shivanshrathii-dot/DSA/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
