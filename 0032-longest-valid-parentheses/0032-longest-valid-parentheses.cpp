@@ -12,7 +12,7 @@ public:
                 if(st.empty()){
                     st.push(i);
                 }else{
-                    maxi=max(maxi,i-st.top());
+                      maxi=max(maxi,i-st.top());
                 }
             }
         }
