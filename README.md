@@ -82,6 +82,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shivanshrathii-dot/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Shivanshrathii-dot/DSA/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2454-next-greater-element-iv](https://github.com/Shivanshrathii-dot/DSA/tree/master/2454-next-greater-element-iv) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Shivanshrathii-dot/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Shivanshrathii-dot/DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/Shivanshrathii-dot/DSA/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2963-count-the-number-of-good-partitions](https://github.com/Shivanshrathii-dot/DSA/tree/master/2963-count-the-number-of-good-partitions) |
@@ -176,6 +177,7 @@
 | [1796-second-largest-digit-in-a-string](https://github.com/Shivanshrathii-dot/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Shivanshrathii-dot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shivanshrathii-dot/DSA/tree/master/2351-first-letter-to-appear-twice) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Shivanshrathii-dot/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/Shivanshrathii-dot/DSA/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2963-count-the-number-of-good-partitions](https://github.com/Shivanshrathii-dot/DSA/tree/master/2963-count-the-number-of-good-partitions) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shivanshrathii-dot/DSA/tree/master/3483-unique-3-digit-even-numbers) |
@@ -320,6 +322,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Shivanshrathii-dot/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Shivanshrathii-dot/DSA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Shivanshrathii-dot/DSA/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Shivanshrathii-dot/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Bucket Sort
 |  |
 | ------- |
